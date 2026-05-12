@@ -1,0 +1,17 @@
+{
+  "name": "sheba-centre",
+  "version": "1.0.0",
+  "description": "Premier Event Venue Lagos - Sheba Centre Ltd",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve .",
+    "build": "echo 'Static build complete'",
+    "dev": "serve . -l 3000"
+  },
+  "keywords": ["event-venue", "lagos", "sheba-centre"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
